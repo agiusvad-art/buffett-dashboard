@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A transparent, weekly-updated Buffett-style quality and value stock screen.">
+  <title>Long View — Buffett-Style Stock Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Long View dashboard home">
+        <span class="brand-mark" aria-hidden="true">LV</span>
+        <span><strong>Long View</strong><small>Quality × Value Screen</small></span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#opportunities">Opportunities</a>
+        <a href="#method">Method</a>
+        <a href="#risks">Risk controls</a>
+      </nav>
+      <div class="status-chip" id="dataStatus">Loading data…</div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">WEEKLY DECISION SUPPORT</p>
+          <h1>Buy wonderful businesses<br><em>at sensible prices.</em></h1>
+          <p class="hero-copy">A transparent Buffett-style screen that separates business quality from valuation, explains every signal, and flags where human judgement is still required.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#opportunities">Review opportunities</a>
+            <button class="button secondary" id="exportCsv">Export current view</button>
+          </div>
+        </div>
+        <aside class="principle-card" aria-label="Investment principle">
+          <span>CORE PRINCIPLE</span>
+          <blockquote>“Price is what you pay. Value is what you get.”</blockquote>
+          <p>This dashboard uses owner-earnings proxies, financial resilience and a margin of safety. It does not mimic Berkshire’s portfolio or replace due diligence.</p>
+        </aside>
+      </section>
+
+      <section class="notice" id="demoNotice" hidden>
+        <strong>Illustrative preview:</strong> the bundled rows are synthetic and are not stock recommendations. Run the live refresh or deploy the included weekly workflow to replace them with market data.
+      </section>
+
+      <section class="kpis" aria-label="Dashboard summary">
+        <article><span>SCREENED</span><strong id="kpiScreened">—</strong><small id="kpiUniverse">companies</small></article>
+        <article><span>BUY CANDIDATES</span><strong id="kpiBuy">—</strong><small>meet all guardrails</small></article>
+        <article><span>MEDIAN QUALITY</span><strong id="kpiQuality">—</strong><small>out of 100</small></article>
+        <article><span>MEDIAN MARGIN OF SAFETY</span><strong id="kpiMos">—</strong><small>model estimate</small></article>
+        <article><span>NEXT REFRESH</span><strong id="kpiRefresh">—</strong><small>Monday, 06:30 UTC</small></article>
+      </section>
+
+      <section class="section" id="opportunities">
+        <div class="section-heading">
+          <div><p class="eyebrow">OPPORTUNITY MAP</p><h2>Quality first. Valuation second.</h2></div>
+          <p>Upper-right names combine stronger business economics with a larger estimated discount to intrinsic value. Click any point or row for the complete rationale.</p>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="legend"><span><i class="dot buy"></i>Potential buy</span><span><i class="dot watch"></i>Watch</span><span><i class="dot hold"></i>Hold</span><span><i class="dot review"></i>Review / avoid</span></div>
+            <span id="chartCount"></span>
+          </div>
+          <div class="chart-wrap" id="scatterPlot" role="img" aria-label="Scatter plot of quality score against margin of safety"></div>
+        </div>
+      </section>
+
+      <section class="section table-section">
+        <div class="section-heading compact">
+          <div><p class="eyebrow">DECISION TABLE</p><h2>Recommendations with evidence</h2></div>
+          <p id="asOf">As of —</p>
+        </div>
+        <div class="toolbar">
+          <label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search company or ticker" aria-label="Search company or ticker"></label>
+          <label>Signal<select id="signalFilter"><option value="all">All signals</option><option value="Potential Buy">Potential buy</option><option value="Watch">Watch</option><option value="Hold">Hold</option><option value="Review / Avoid">Review / avoid</option><option value="Manual Review">Manual review</option></select></label>
+          <label>Sector<select id="sectorFilter"><option value="all">All sectors</option></select></label>
+          <label>Sort<select id="sortSelect"><option value="score-desc">Overall score</option><option value="mos-desc">Margin of safety</option><option value="quality-desc">Quality score</option><option value="ticker-asc">Ticker A–Z</option></select></label>
+        </div>
+        <div class="table-card">
+          <table>
+            <thead><tr><th>Company</th><th>Signal</th><th>Overall</th><th>Quality</th><th>Owner earnings yield</th><th>Margin of safety</th><th>Weekly move</th><th><span class="sr-only">Details</span></th></tr></thead>
+            <tbody id="stockRows"></tbody>
+          </table>
+          <div class="empty" id="emptyState" hidden>No companies match the current filters.</div>
+        </div>
+        <p class="table-note">Signals are systematic screening outputs, not personalised advice. “Review / avoid” means the screen sees weak economics, valuation risk or missing data—not an instruction to short or sell.</p>
+      </section>
+
+      <section class="section method-grid" id="method">
+        <div>
+          <p class="eyebrow">METHODOLOGY</p>
+          <h2>A disciplined approximation, not Buffett in a formula.</h2>
+          <p class="lead">The model makes its assumptions visible. It rewards durable cash generation and conservative financing, then asks whether the price leaves room for error.</p>
+        </div>
+        <div class="score-stack">
+          <article><div><span class="score-icon">Q</span><h3>Business quality</h3><strong>45%</strong></div><p>Return on equity, free-cash-flow margin and cash conversion. High accounting profit without cash receives less credit.</p></article>
+          <article><div><span class="score-icon">D</span><h3>Durability</h3><strong>20%</strong></div><p>Five-year revenue and free-cash-flow trends plus consistency. Smooth compounding scores better than a single exceptional year.</p></article>
+          <article><div><span class="score-icon">B</span><h3>Balance sheet</h3><strong>15%</strong></div><p>Net debt relative to cash generation and debt-to-equity. Excess leverage creates a guardrail even when valuation looks cheap.</p></article>
+          <article><div><span class="score-icon">V</span><h3>Valuation</h3><strong>20%</strong></div><p>Owner-earnings yield, earnings multiple and a conservative cash-flow valuation using a 10% discount rate.</p></article>
+        </div>
+      </section>
+
+      <section class="section rules" id="risks">
+        <div class="section-heading"><div><p class="eyebrow">SIGNAL RULES</p><h2>What moves a company into each category</h2></div></div>
+        <div class="rule-grid">
+          <article class="rule buy-rule"><span>01</span><h3>Potential buy</h3><p>Overall score ≥ 75, margin of safety ≥ 15%, positive owner earnings and leverage within guardrails.</p></article>
+          <article class="rule watch-rule"><span>02</span><h3>Watch</h3><p>Overall score ≥ 60 with no critical red flag, but valuation or one quality dimension is not yet strong enough.</p></article>
+          <article class="rule hold-rule"><span>03</span><h3>Hold</h3><p>Overall score ≥ 50 and the valuation is not severely stretched. Portfolio context is required before any action.</p></article>
+          <article class="rule review-rule"><span>04</span><h3>Review / avoid</h3><p>Low score, negative cash generation, high leverage, a large premium to estimated value, or insufficient data.</p></article>
+        </div>
+      </section>
+
+      <section class="section source-card">
+        <div><p class="eyebrow">DATA & GOVERNANCE</p><h2>Designed to be challenged.</h2></div>
+        <div>
+          <p><strong>Weekly data:</strong> price and financial-statement data are retrieved by the Python refresh job. Every row displays freshness and missing-data flags.</p>
+          <p><strong>Model limits:</strong> a screen cannot reliably measure brand strength, management integrity, regulatory risk or maintenance capital expenditure. Read filings before acting.</p>
+          <p><strong>Production use:</strong> the bundled no-key adapter uses yfinance. Replace it with a licensed feed for investment, regulated or client-facing use.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>Long View dashboard</span><span>Research tool · Not financial advice · See README for deployment and data licensing</span></footer>
+  </div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="drawer" id="detailDrawer" aria-hidden="true" aria-labelledby="drawerTitle">
+    <button class="drawer-close" id="drawerClose" aria-label="Close details">×</button>
+    <div id="drawerContent"></div>
+  </aside>
+
+  <script src="data/recommendations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

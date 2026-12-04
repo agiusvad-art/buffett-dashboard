@@ -1,0 +1,22 @@
+{
+  "universe": [
+    "AAPL", "MSFT", "GOOGL", "AMZN", "META", "ORCL", "CSCO", "ADBE",
+    "V", "MA", "SPGI", "ICE",
+    "COST", "WMT", "HD", "LOW", "KO", "PEP", "PG", "CL", "MCD",
+    "JNJ", "ABBV", "MRK", "UNH",
+    "XOM", "CVX", "COP",
+    "CAT", "DE", "ADP", "ACN", "TXN", "QCOM", "LIN", "SHW", "UPS", "WM", "NEE", "DUK"
+  ],
+  "thresholds": {
+    "buy_score": 75,
+    "buy_margin_of_safety": 0.15,
+    "watch_score": 60,
+    "hold_score": 50,
+    "max_net_debt_to_fcf": 3.0,
+    "discount_rate": 0.10,
+    "terminal_growth": 0.025,
+    "max_initial_growth": 0.10
+  },
+  "manual_review_sectors": ["Financial Services"],
+  "currency": "USD"
+}
