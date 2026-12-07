@@ -1,6 +1,6 @@
 window.BUFFETT_DASHBOARD_DATA = {
   "meta": {
-    "as_of": "2026-12-04T11:07:23Z",
+    "as_of": "2026-12-07T20:06:39Z",
     "mode": "live",
     "currency": "USD",
     "universe_size": 40,
@@ -14,16 +14,16 @@ window.BUFFETT_DASHBOARD_DATA = {
       "name": "Adobe Inc.",
       "sector": "Technology",
       "recommendation": "Potential Buy",
-      "overall_score": 95.5,
-      "margin_of_safety": 1.168779,
+      "overall_score": 95.6,
+      "margin_of_safety": 1.18392,
       "scores": {
         "quality": 100.0,
         "durability": 84.9,
         "balance_sheet": 90.8,
-        "valuation": 99.4
+        "valuation": 99.9
       },
       "metrics": {
-        "price": 217.809998,
+        "price": 216.300003,
         "intrinsic_value": 472.381809,
         "roe": 0.613439,
         "fcf_margin": 0.414489,
@@ -33,9 +33,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 0.00538,
         "debt_to_equity": 0.571969,
-        "owner_earnings_yield": 0.116218,
-        "trailing_pe": 12.439177,
-        "margin_of_safety": 1.168779,
+        "owner_earnings_yield": 0.117029,
+        "trailing_pe": 12.077052,
+        "margin_of_safety": 1.18392,
         "data_flags": []
       },
       "positives": [
@@ -47,26 +47,26 @@ window.BUFFETT_DASHBOARD_DATA = {
       "risks": [],
       "summary": "Quality and valuation clear every model guardrail; prioritise full business and filing due diligence.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=ADBE",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.1,
+      "previous_recommendation": "Potential Buy"
     },
     {
       "ticker": "ACN",
       "name": "Accenture plc",
       "sector": "Technology",
       "recommendation": "Potential Buy",
-      "overall_score": 85.7,
-      "margin_of_safety": 0.191901,
+      "overall_score": 85.3,
+      "margin_of_safety": 0.188949,
       "scores": {
         "quality": 91.0,
         "durability": 70.1,
         "balance_sheet": 94.4,
-        "valuation": 82.8
+        "valuation": 80.9
       },
       "metrics": {
-        "price": 249.699997,
+        "price": 250.320007,
         "intrinsic_value": 297.61773,
         "roe": 0.265055,
         "fcf_margin": 0.156647,
@@ -76,9 +76,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 0.048123,
         "debt_to_equity": 0.424395,
-        "owner_earnings_yield": 0.07878,
-        "trailing_pe": 17.364395,
-        "margin_of_safety": 0.191901,
+        "owner_earnings_yield": 0.078585,
+        "trailing_pe": 18.460176,
+        "margin_of_safety": 0.188949,
         "data_flags": []
       },
       "positives": [
@@ -90,26 +90,26 @@ window.BUFFETT_DASHBOARD_DATA = {
       "risks": [],
       "summary": "Quality and valuation clear every model guardrail; prioritise full business and filing due diligence.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=ACN",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.4,
+      "previous_recommendation": "Potential Buy"
     },
     {
       "ticker": "META",
       "name": "Meta Platforms, Inc.",
       "sector": "Communication Services",
       "recommendation": "Watch",
-      "overall_score": 74.9,
-      "margin_of_safety": -0.382273,
+      "overall_score": 74.5,
+      "margin_of_safety": -0.404781,
       "scores": {
         "quality": 79.2,
         "durability": 100.0,
         "balance_sheet": 95.5,
-        "valuation": 24.6
+        "valuation": 22.8
       },
       "metrics": {
-        "price": 627.51001,
+        "price": 651.23999,
         "intrinsic_value": 387.630185,
         "roe": 0.278297,
         "fcf_margin": 0.229437,
@@ -119,9 +119,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 0.04999,
         "debt_to_equity": 0.38619,
-        "owner_earnings_yield": 0.028745,
-        "trailing_pe": 21.409418,
-        "margin_of_safety": -0.382273,
+        "owner_earnings_yield": 0.027699,
+        "trailing_pe": 22.218016,
+        "margin_of_safety": -0.404781,
         "data_flags": []
       },
       "positives": [
@@ -131,30 +131,30 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Conservative 0.0\u00d7 net debt / FCF"
       ],
       "risks": [
-        "Price is 38.2% above modelled value"
+        "Price is 40.5% above modelled value"
       ],
       "summary": "The business shows investable traits, but valuation or one quality dimension needs improvement.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=META",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.4,
+      "previous_recommendation": "Watch"
     },
     {
       "ticker": "ADP",
       "name": "Automatic Data Processing, Inc.",
       "sector": "Technology",
       "recommendation": "Watch",
-      "overall_score": 73.5,
-      "margin_of_safety": -0.379803,
+      "overall_score": 73.4,
+      "margin_of_safety": -0.389048,
       "scores": {
         "quality": 94.4,
         "durability": 75.3,
         "balance_sheet": 79.4,
-        "valuation": 20.2
+        "valuation": 19.5
       },
       "metrics": {
-        "price": 315.209991,
+        "price": 319.980011,
         "intrinsic_value": 195.492307,
         "roe": 0.731778,
         "fcf_margin": 0.217616,
@@ -164,9 +164,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 0.217897,
         "debt_to_equity": 0.873922,
-        "owner_earnings_yield": 0.038383,
-        "trailing_pe": 28.118643,
-        "margin_of_safety": -0.379803,
+        "owner_earnings_yield": 0.037811,
+        "trailing_pe": 28.367023,
+        "margin_of_safety": -0.389048,
         "data_flags": []
       },
       "positives": [
@@ -176,14 +176,14 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Revenue compounded at 6.8%"
       ],
       "risks": [
-        "Price is 38.0% above modelled value"
+        "Price is 38.9% above modelled value"
       ],
       "summary": "The business shows investable traits, but valuation or one quality dimension needs improvement.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=ADP",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.1,
+      "previous_recommendation": "Watch"
     },
     {
       "ticker": "AAPL",
@@ -191,15 +191,15 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Technology",
       "recommendation": "Watch",
       "overall_score": 70.7,
-      "margin_of_safety": -0.546008,
+      "margin_of_safety": -0.547937,
       "scores": {
         "quality": 91.9,
         "durability": 79.6,
         "balance_sheet": 84.6,
-        "valuation": 3.9
+        "valuation": 3.8
       },
       "metrics": {
-        "price": 346.850006,
+        "price": 348.329987,
         "intrinsic_value": 157.467109,
         "roe": 1.179155,
         "fcf_margin": 0.28414,
@@ -209,9 +209,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 0.171907,
         "debt_to_equity": 0.714683,
-        "owner_earnings_yield": 0.026993,
-        "trailing_pe": 39.059685,
-        "margin_of_safety": -0.546008,
+        "owner_earnings_yield": 0.026878,
+        "trailing_pe": 38.78953,
+        "margin_of_safety": -0.547937,
         "data_flags": []
       },
       "positives": [
@@ -221,31 +221,31 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Revenue compounded at 7.7%"
       ],
       "risks": [
-        "Price is 54.6% above modelled value",
-        "High 39.1\u00d7 trailing earnings multiple"
+        "Price is 54.8% above modelled value",
+        "High 38.8\u00d7 trailing earnings multiple"
       ],
       "summary": "The business shows investable traits, but valuation or one quality dimension needs improvement.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=AAPL",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Watch"
     },
     {
       "ticker": "MA",
       "name": "Mastercard Incorporated",
       "sector": "Financial Services",
       "recommendation": "Manual Review",
-      "overall_score": 70.2,
-      "margin_of_safety": -0.482036,
+      "overall_score": 70.1,
+      "margin_of_safety": -0.488487,
       "scores": {
         "quality": 95.1,
         "durability": 99.4,
         "balance_sheet": 43.9,
-        "valuation": 4.6
+        "valuation": 4.4
       },
       "metrics": {
-        "price": 666.830017,
+        "price": 675.23999,
         "intrinsic_value": 345.393949,
         "roe": 1.9346,
         "fcf_margin": 0.501144,
@@ -255,9 +255,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 0.493032,
         "debt_to_equity": 2.455732,
-        "owner_earnings_yield": 0.028288,
-        "trailing_pe": 35.022583,
-        "margin_of_safety": -0.482036,
+        "owner_earnings_yield": 0.027935,
+        "trailing_pe": 35.464283,
+        "margin_of_safety": -0.488487,
         "data_flags": []
       },
       "positives": [
@@ -267,31 +267,31 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Revenue compounded at 13.8%"
       ],
       "risks": [
-        "Price is 48.2% above modelled value",
-        "High 35.0\u00d7 trailing earnings multiple"
+        "Price is 48.8% above modelled value",
+        "High 35.5\u00d7 trailing earnings multiple"
       ],
       "summary": "The generic free-cash-flow model is not reliable enough for an automated signal.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=MA",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.1,
+      "previous_recommendation": "Manual Review"
     },
     {
       "ticker": "SPGI",
       "name": "S&P Global Inc.",
       "sector": "Financial Services",
       "recommendation": "Manual Review",
-      "overall_score": 69.8,
-      "margin_of_safety": -0.32619,
+      "overall_score": 69.4,
+      "margin_of_safety": -0.346885,
       "scores": {
         "quality": 79.1,
         "durability": 97.9,
         "balance_sheet": 67.7,
-        "valuation": 22.4
+        "valuation": 20.4
       },
       "metrics": {
-        "price": 461.070007,
+        "price": 475.679993,
         "intrinsic_value": 310.673796,
         "roe": 0.143637,
         "fcf_margin": 0.355764,
@@ -301,9 +301,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 2.159274,
         "debt_to_equity": 0.436341,
-        "owner_earnings_yield": 0.040819,
-        "trailing_pe": 27.54301,
-        "margin_of_safety": -0.32619,
+        "owner_earnings_yield": 0.039565,
+        "trailing_pe": 28.415771,
+        "margin_of_safety": -0.346885,
         "data_flags": []
       },
       "positives": [
@@ -312,14 +312,14 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Revenue compounded at 11.1%"
       ],
       "risks": [
-        "Price is 32.6% above modelled value"
+        "Price is 34.7% above modelled value"
       ],
       "summary": "The generic free-cash-flow model is not reliable enough for an automated signal.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=SPGI",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.4,
+      "previous_recommendation": "Manual Review"
     },
     {
       "ticker": "V",
@@ -327,15 +327,15 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Financial Services",
       "recommendation": "Manual Review",
       "overall_score": 68.9,
-      "margin_of_safety": -0.45594,
+      "margin_of_safety": -0.460789,
       "scores": {
         "quality": 87.5,
         "durability": 79.5,
         "balance_sheet": 85.2,
-        "valuation": 4.3
+        "valuation": 4.0
       },
       "metrics": {
-        "price": 430.329987,
+        "price": 434.200012,
         "intrinsic_value": 234.125218,
         "roe": 0.650882,
         "fcf_margin": 0.480513,
@@ -345,9 +345,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 0.362153,
         "debt_to_equity": 0.611199,
-        "owner_earnings_yield": 0.027471,
-        "trailing_pe": 34.929382,
-        "margin_of_safety": -0.45594,
+        "owner_earnings_yield": 0.027226,
+        "trailing_pe": 35.243507,
+        "margin_of_safety": -0.460789,
         "data_flags": []
       },
       "positives": [
@@ -357,30 +357,31 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Revenue compounded at 12.0%"
       ],
       "risks": [
-        "Price is 45.6% above modelled value"
+        "Price is 46.1% above modelled value",
+        "High 35.2\u00d7 trailing earnings multiple"
       ],
       "summary": "The generic free-cash-flow model is not reliable enough for an automated signal.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=V",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Manual Review"
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
       "sector": "Communication Services",
       "recommendation": "Watch",
-      "overall_score": 68.0,
-      "margin_of_safety": -0.164419,
+      "overall_score": 68.2,
+      "margin_of_safety": -0.154902,
       "scores": {
         "quality": 65.5,
         "durability": 83.9,
         "balance_sheet": 100.0,
-        "valuation": 33.8
+        "valuation": 34.7
       },
       "metrics": {
-        "price": 291.709991,
+        "price": 288.424988,
         "intrinsic_value": 243.747283,
         "roe": 0.318279,
         "fcf_margin": 0.181876,
@@ -390,9 +391,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": -0.92201,
         "debt_to_equity": 0.142779,
-        "owner_earnings_yield": 0.02043,
-        "trailing_pe": 15.130186,
-        "margin_of_safety": -0.164419,
+        "owner_earnings_yield": 0.020662,
+        "trailing_pe": 14.959802,
+        "margin_of_safety": -0.154902,
         "data_flags": []
       },
       "positives": [
@@ -403,76 +404,31 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "risks": [
         "Weak 0.6\u00d7 cash conversion",
-        "Low 2.0% owner-earnings yield",
-        "Price is 16.4% above modelled value"
+        "Low 2.1% owner-earnings yield",
+        "Price is 15.5% above modelled value"
       ],
       "summary": "The business shows investable traits, but valuation or one quality dimension needs improvement.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=GOOGL",
-      "score_change": null,
-      "previous_recommendation": null
-    },
-    {
-      "ticker": "CL",
-      "name": "Colgate-Palmolive Company",
-      "sector": "Consumer Defensive",
-      "recommendation": "Watch",
-      "overall_score": 66.0,
-      "margin_of_safety": -0.408271,
-      "scores": {
-        "quality": 95.5,
-        "durability": 81.6,
-        "balance_sheet": 25.0,
-        "valuation": 14.7
-      },
-      "metrics": {
-        "price": 98.459999,
-        "intrinsic_value": 58.261602,
-        "roe": 39.481481,
-        "fcf_margin": 0.178295,
-        "fcf_conversion": 1.704503,
-        "revenue_cagr": 0.042925,
-        "fcf_cagr": 0.250073,
-        "positive_fcf_ratio": 1.0,
-        "net_debt_to_fcf": 1.99945,
-        "debt_to_equity": 158.407407,
-        "owner_earnings_yield": 0.04643,
-        "trailing_pe": 38.311283,
-        "margin_of_safety": -0.408271,
-        "data_flags": []
-      },
-      "positives": [
-        "Strong 3948.1% return on equity",
-        "Healthy 17.8% free-cash-flow margin",
-        "Cash conversion is 1.7\u00d7 net income"
-      ],
-      "risks": [
-        "Price is 40.8% above modelled value",
-        "High 38.3\u00d7 trailing earnings multiple"
-      ],
-      "summary": "The business shows investable traits, but valuation or one quality dimension needs improvement.",
-      "data_completeness": 100,
-      "data_date": "2026-12-03",
-      "source_url": "https://www.sec.gov/edgar/search/#/q=CL",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.2,
+      "previous_recommendation": "Watch"
     },
     {
       "ticker": "QCOM",
       "name": "QUALCOMM Incorporated",
       "sector": "Technology",
       "recommendation": "Watch",
-      "overall_score": 65.5,
-      "margin_of_safety": -0.271654,
+      "overall_score": 66.7,
+      "margin_of_safety": -0.209197,
       "scores": {
         "quality": 73.1,
         "durability": 54.4,
         "balance_sheet": 82.2,
-        "valuation": 47.2
+        "valuation": 53.0
       },
       "metrics": {
-        "price": 169.029999,
+        "price": 155.679993,
         "intrinsic_value": 123.112261,
         "roe": 0.448275,
         "fcf_margin": 0.200626,
@@ -482,9 +438,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 0.858976,
         "debt_to_equity": 0.497089,
-        "owner_earnings_yield": 0.047832,
-        "trailing_pe": 13.113266,
-        "margin_of_safety": -0.271654,
+        "owner_earnings_yield": 0.051934,
+        "trailing_pe": 12.258267,
+        "margin_of_safety": -0.209197,
         "data_flags": []
       },
       "positives": [
@@ -494,30 +450,75 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Conservative 0.9\u00d7 net debt / FCF"
       ],
       "risks": [
-        "Price is 27.2% above modelled value"
+        "Price is 20.9% above modelled value"
       ],
       "summary": "The business shows investable traits, but valuation or one quality dimension needs improvement.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=QCOM",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 1.2,
+      "previous_recommendation": "Watch"
+    },
+    {
+      "ticker": "CL",
+      "name": "Colgate-Palmolive Company",
+      "sector": "Consumer Defensive",
+      "recommendation": "Watch",
+      "overall_score": 66.0,
+      "margin_of_safety": -0.409291,
+      "scores": {
+        "quality": 95.5,
+        "durability": 81.6,
+        "balance_sheet": 25.0,
+        "valuation": 14.6
+      },
+      "metrics": {
+        "price": 98.629997,
+        "intrinsic_value": 58.261602,
+        "roe": 39.481481,
+        "fcf_margin": 0.178295,
+        "fcf_conversion": 1.704503,
+        "revenue_cagr": 0.042925,
+        "fcf_cagr": 0.250073,
+        "positive_fcf_ratio": 1.0,
+        "net_debt_to_fcf": 1.99945,
+        "debt_to_equity": 158.407407,
+        "owner_earnings_yield": 0.04635,
+        "trailing_pe": 38.37743,
+        "margin_of_safety": -0.409291,
+        "data_flags": []
+      },
+      "positives": [
+        "Strong 3948.1% return on equity",
+        "Healthy 17.8% free-cash-flow margin",
+        "Cash conversion is 1.7\u00d7 net income"
+      ],
+      "risks": [
+        "Price is 40.9% above modelled value",
+        "High 38.4\u00d7 trailing earnings multiple"
+      ],
+      "summary": "The business shows investable traits, but valuation or one quality dimension needs improvement.",
+      "data_completeness": 100,
+      "data_date": "2026-12-07",
+      "source_url": "https://www.sec.gov/edgar/search/#/q=CL",
+      "score_change": 0.0,
+      "previous_recommendation": "Watch"
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
       "sector": "Technology",
       "recommendation": "Watch",
-      "overall_score": 64.1,
-      "margin_of_safety": -0.633813,
+      "overall_score": 64.3,
+      "margin_of_safety": -0.62259,
       "scores": {
         "quality": 66.7,
         "durability": 79.8,
         "balance_sheet": 100.0,
-        "valuation": 15.4
+        "valuation": 16.4
       },
       "metrics": {
-        "price": 467.109985,
+        "price": 453.220001,
         "intrinsic_value": 171.049787,
         "roe": 0.302335,
         "fcf_margin": 0.201866,
@@ -527,9 +528,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": -0.295953,
         "debt_to_equity": 0.128453,
-        "owner_earnings_yield": 0.019311,
-        "trailing_pe": 24.379436,
-        "margin_of_safety": -0.633813,
+        "owner_earnings_yield": 0.019903,
+        "trailing_pe": 23.653967,
+        "margin_of_safety": -0.62259,
         "data_flags": []
       },
       "positives": [
@@ -540,31 +541,31 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "risks": [
         "Weak 0.5\u00d7 cash conversion",
-        "Low 1.9% owner-earnings yield",
-        "Price is 63.4% above modelled value"
+        "Low 2.0% owner-earnings yield",
+        "Price is 62.3% above modelled value"
       ],
       "summary": "The business shows investable traits, but valuation or one quality dimension needs improvement.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=MSFT",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.2,
+      "previous_recommendation": "Watch"
     },
     {
       "ticker": "CSCO",
       "name": "Cisco Systems, Inc.",
       "sector": "Technology",
       "recommendation": "Watch",
-      "overall_score": 63.6,
-      "margin_of_safety": -0.607008,
+      "overall_score": 63.5,
+      "margin_of_safety": -0.611356,
       "scores": {
         "quality": 88.7,
         "durability": 46.6,
         "balance_sheet": 77.0,
-        "valuation": 14.1
+        "valuation": 13.4
       },
       "metrics": {
-        "price": 109.059998,
+        "price": 110.279999,
         "intrinsic_value": 42.859707,
         "roe": 0.263836,
         "fcf_margin": 0.201611,
@@ -574,9 +575,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 1.066421,
         "debt_to_equity": 0.587312,
-        "owner_earnings_yield": 0.029693,
-        "trailing_pe": 29.005318,
-        "margin_of_safety": -0.607008,
+        "owner_earnings_yield": 0.02937,
+        "trailing_pe": 29.324469,
+        "margin_of_safety": -0.611356,
         "data_flags": []
       },
       "positives": [
@@ -586,30 +587,30 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Conservative 1.1\u00d7 net debt / FCF"
       ],
       "risks": [
-        "Price is 60.7% above modelled value"
+        "Price is 61.1% above modelled value"
       ],
       "summary": "The business shows investable traits, but valuation or one quality dimension needs improvement.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=CSCO",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.1,
+      "previous_recommendation": "Watch"
     },
     {
       "ticker": "PG",
       "name": "Procter & Gamble Company (The)",
       "sector": "Consumer Defensive",
       "recommendation": "Watch",
-      "overall_score": 62.7,
-      "margin_of_safety": -0.562574,
+      "overall_score": 62.5,
+      "margin_of_safety": -0.567049,
       "scores": {
         "quality": 82.4,
         "durability": 54.7,
         "balance_sheet": 68.0,
-        "valuation": 22.3
+        "valuation": 21.5
       },
       "metrics": {
-        "price": 175.149994,
+        "price": 176.960007,
         "intrinsic_value": 76.615082,
         "roe": 0.296703,
         "fcf_margin": 0.174039,
@@ -619,9 +620,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 1.656037,
         "debt_to_equity": 0.647658,
-        "owner_earnings_yield": 0.037312,
-        "trailing_pe": 26.259369,
-        "margin_of_safety": -0.562574,
+        "owner_earnings_yield": 0.03693,
+        "trailing_pe": 26.650604,
+        "margin_of_safety": -0.567049,
         "data_flags": []
       },
       "positives": [
@@ -630,14 +631,14 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Cash conversion is 0.9\u00d7 net income"
       ],
       "risks": [
-        "Price is 56.3% above modelled value"
+        "Price is 56.7% above modelled value"
       ],
       "summary": "The business shows investable traits, but valuation or one quality dimension needs improvement.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=PG",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.2,
+      "previous_recommendation": "Watch"
     },
     {
       "ticker": "JNJ",
@@ -645,15 +646,15 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Healthcare",
       "recommendation": "Review / Avoid",
       "overall_score": 59.6,
-      "margin_of_safety": -0.571159,
+      "margin_of_safety": -0.576097,
       "scores": {
         "quality": 77.2,
         "durability": 64.4,
         "balance_sheet": 72.3,
-        "valuation": 5.7
+        "valuation": 5.6
       },
       "metrics": {
-        "price": 264.380005,
+        "price": 267.459991,
         "intrinsic_value": 113.37696,
         "roe": 0.328706,
         "fcf_margin": 0.205036,
@@ -663,9 +664,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 1.44105,
         "debt_to_equity": 0.587818,
-        "owner_earnings_yield": 0.030345,
-        "trailing_pe": 40.611366,
-        "margin_of_safety": -0.571159,
+        "owner_earnings_yield": 0.029996,
+        "trailing_pe": 40.585735,
+        "margin_of_safety": -0.576097,
         "data_flags": []
       },
       "positives": [
@@ -674,15 +675,15 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Conservative 1.4\u00d7 net debt / FCF"
       ],
       "risks": [
-        "Price is 57.1% above modelled value",
+        "Price is 57.6% above modelled value",
         "High 40.6\u00d7 trailing earnings multiple"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=JNJ",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "ICE",
@@ -690,7 +691,7 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Financial Services",
       "recommendation": "Manual Review",
       "overall_score": 59.0,
-      "margin_of_safety": -0.452633,
+      "margin_of_safety": -0.458305,
       "scores": {
         "quality": 71.9,
         "durability": 79.5,
@@ -698,7 +699,7 @@ window.BUFFETT_DASHBOARD_DATA = {
         "valuation": 25.9
       },
       "metrics": {
-        "price": 176.660004,
+        "price": 178.509995,
         "intrinsic_value": 96.697884,
         "roe": 0.114646,
         "fcf_margin": 0.30625,
@@ -708,9 +709,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 4.304572,
         "debt_to_equity": 0.701331,
-        "owner_earnings_yield": 0.039209,
-        "trailing_pe": 24.50208,
-        "margin_of_safety": -0.452633,
+        "owner_earnings_yield": 0.038802,
+        "trailing_pe": 24.320162,
+        "margin_of_safety": -0.458305,
         "data_flags": []
       },
       "positives": [
@@ -720,14 +721,14 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "risks": [
         "Elevated 4.3\u00d7 net debt / FCF",
-        "Price is 45.3% above modelled value"
+        "Price is 45.8% above modelled value"
       ],
       "summary": "The generic free-cash-flow model is not reliable enough for an automated signal.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=ICE",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Manual Review"
     },
     {
       "ticker": "COST",
@@ -735,7 +736,7 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Consumer Defensive",
       "recommendation": "Review / Avoid",
       "overall_score": 57.2,
-      "margin_of_safety": -0.644589,
+      "margin_of_safety": -0.64584,
       "scores": {
         "quality": 57.9,
         "durability": 80.7,
@@ -743,7 +744,7 @@ window.BUFFETT_DASHBOARD_DATA = {
         "valuation": 0.0
       },
       "metrics": {
-        "price": 1095.26001,
+        "price": 1099.130005,
         "intrinsic_value": 389.267345,
         "roe": 0.257688,
         "fcf_margin": 0.030948,
@@ -753,9 +754,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": -1.356321,
         "debt_to_equity": 0.239533,
-        "owner_earnings_yield": 0.019331,
-        "trailing_pe": 52.229855,
-        "margin_of_safety": -0.644589,
+        "owner_earnings_yield": 0.019263,
+        "trailing_pe": 52.414402,
+        "margin_of_safety": -0.64584,
         "data_flags": []
       },
       "positives": [
@@ -767,31 +768,31 @@ window.BUFFETT_DASHBOARD_DATA = {
       "risks": [
         "Thin 3.1% free-cash-flow margin",
         "Low 1.9% owner-earnings yield",
-        "Price is 64.5% above modelled value",
-        "High 52.2\u00d7 trailing earnings multiple"
+        "Price is 64.6% above modelled value",
+        "High 52.4\u00d7 trailing earnings multiple"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=COST",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "WM",
       "name": "Waste Management, Inc.",
       "sector": "Industrials",
       "recommendation": "Review / Avoid",
-      "overall_score": 52.1,
-      "margin_of_safety": -0.720964,
+      "overall_score": 52.0,
+      "margin_of_safety": -0.724537,
       "scores": {
         "quality": 74.0,
         "durability": 84.6,
         "balance_sheet": 0.0,
-        "valuation": 9.4
+        "valuation": 9.0
       },
       "metrics": {
-        "price": 242.119995,
+        "price": 245.259995,
         "intrinsic_value": 67.560103,
         "roe": 0.271071,
         "fcf_margin": 0.111728,
@@ -801,9 +802,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 8.06321,
         "debt_to_equity": 2.292993,
-        "owner_earnings_yield": 0.029249,
-        "trailing_pe": 32.068874,
-        "margin_of_safety": -0.720964,
+        "owner_earnings_yield": 0.028875,
+        "trailing_pe": 32.18635,
+        "margin_of_safety": -0.724537,
         "data_flags": []
       },
       "positives": [
@@ -813,14 +814,14 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "risks": [
         "Elevated 8.1\u00d7 net debt / FCF",
-        "Price is 72.1% above modelled value"
+        "Price is 72.5% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=WM",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.1,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "MRK",
@@ -828,7 +829,7 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Healthcare",
       "recommendation": "Review / Avoid",
       "overall_score": 50.4,
-      "margin_of_safety": -0.605968,
+      "margin_of_safety": -0.606354,
       "scores": {
         "quality": 73.0,
         "durability": 45.5,
@@ -836,7 +837,7 @@ window.BUFFETT_DASHBOARD_DATA = {
         "valuation": 8.4
       },
       "metrics": {
-        "price": 142.75,
+        "price": 142.889999,
         "intrinsic_value": 56.248117,
         "roe": 0.346995,
         "fcf_margin": 0.190122,
@@ -846,9 +847,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 2.81343,
         "debt_to_equity": 0.937897,
-        "owner_earnings_yield": 0.035122,
-        "trailing_pe": 142.75,
-        "margin_of_safety": -0.605968,
+        "owner_earnings_yield": 0.035088,
+        "trailing_pe": 142.89,
+        "margin_of_safety": -0.606354,
         "data_flags": []
       },
       "positives": [
@@ -857,30 +858,30 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "risks": [
         "Price is 60.6% above modelled value",
-        "High 142.8\u00d7 trailing earnings multiple"
+        "High 142.9\u00d7 trailing earnings multiple"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=MRK",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "SHW",
       "name": "Sherwin-Williams Company (The)",
       "sector": "Basic Materials",
       "recommendation": "Review / Avoid",
-      "overall_score": 50.3,
-      "margin_of_safety": -0.736809,
+      "overall_score": 50.2,
+      "margin_of_safety": -0.736868,
       "scores": {
         "quality": 73.9,
         "durability": 76.4,
         "balance_sheet": 0.0,
-        "valuation": 8.8
+        "valuation": 8.4
       },
       "metrics": {
-        "price": 360.519989,
+        "price": 360.600006,
         "intrinsic_value": 94.88548,
         "roe": 0.558576,
         "fcf_margin": 0.11258,
@@ -890,9 +891,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 4.798568,
         "debt_to_equity": 2.814649,
-        "owner_earnings_yield": 0.030472,
-        "trailing_pe": 32.984444,
-        "margin_of_safety": -0.736809,
+        "owner_earnings_yield": 0.030465,
+        "trailing_pe": 33.173874,
+        "margin_of_safety": -0.736868,
         "data_flags": []
       },
       "positives": [
@@ -905,26 +906,26 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=SHW",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.1,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "MCD",
       "name": "McDonald's Corporation",
       "sector": "Consumer Cyclical",
       "recommendation": "Review / Avoid",
-      "overall_score": 49.5,
-      "margin_of_safety": -0.720704,
+      "overall_score": 49.3,
+      "margin_of_safety": -0.725539,
       "scores": {
         "quality": 49.5,
         "durability": 71.0,
         "balance_sheet": 50.0,
-        "valuation": 27.8
+        "valuation": 26.6
       },
       "metrics": {
-        "price": 281.0,
+        "price": 285.950012,
         "intrinsic_value": 78.482183,
         "roe": -4.783799,
         "fcf_margin": 0.267287,
@@ -934,9 +935,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 7.520178,
         "debt_to_equity": -30.622346,
-        "owner_earnings_yield": 0.036233,
-        "trailing_pe": 22.039215,
-        "margin_of_safety": -0.720704,
+        "owner_earnings_yield": 0.035606,
+        "trailing_pe": 22.622627,
+        "margin_of_safety": -0.725539,
         "data_flags": []
       },
       "positives": [
@@ -945,30 +946,30 @@ window.BUFFETT_DASHBOARD_DATA = {
       "risks": [
         "Low -478.4% return on equity",
         "Elevated 7.5\u00d7 net debt / FCF",
-        "Price is 72.1% above modelled value"
+        "Price is 72.6% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=MCD",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.2,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "PEP",
       "name": "Pepsico, Inc.",
       "sector": "Consumer Defensive",
       "recommendation": "Review / Avoid",
-      "overall_score": 49.0,
-      "margin_of_safety": -0.65316,
+      "overall_score": 49.2,
+      "margin_of_safety": -0.649694,
       "scores": {
         "quality": 62.6,
         "durability": 68.1,
         "balance_sheet": 0.0,
-        "valuation": 36.3
+        "valuation": 37.1
       },
       "metrics": {
-        "price": 139.509995,
+        "price": 138.130005,
         "intrinsic_value": 48.387714,
         "roe": 0.403803,
         "fcf_margin": 0.081682,
@@ -978,9 +979,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 5.262122,
         "debt_to_equity": 2.445408,
-        "owner_earnings_yield": 0.040354,
-        "trailing_pe": 17.771975,
-        "margin_of_safety": -0.65316,
+        "owner_earnings_yield": 0.040755,
+        "trailing_pe": 17.3761,
+        "margin_of_safety": -0.649694,
         "data_flags": []
       },
       "positives": [
@@ -989,14 +990,14 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "risks": [
         "Elevated 5.3\u00d7 net debt / FCF",
-        "Price is 65.3% above modelled value"
+        "Price is 65.0% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=PEP",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.2,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "ABBV",
@@ -1004,15 +1005,15 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Healthcare",
       "recommendation": "Review / Avoid",
       "overall_score": 48.6,
-      "margin_of_safety": -0.656124,
+      "margin_of_safety": -0.659946,
       "scores": {
         "quality": 66.7,
         "durability": 42.3,
         "balance_sheet": 56.4,
-        "valuation": 8.5
+        "valuation": 8.3
       },
       "metrics": {
-        "price": 285.600006,
+        "price": 288.810089,
         "intrinsic_value": 98.210916,
         "roe": -1.292355,
         "fcf_margin": 0.291302,
@@ -1022,9 +1023,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 3.493433,
         "debt_to_equity": -20.640979,
-        "owner_earnings_yield": 0.035291,
-        "trailing_pe": 49.072166,
-        "margin_of_safety": -0.656124,
+        "owner_earnings_yield": 0.034899,
+        "trailing_pe": 49.623726,
+        "margin_of_safety": -0.659946,
         "data_flags": []
       },
       "positives": [
@@ -1034,31 +1035,31 @@ window.BUFFETT_DASHBOARD_DATA = {
       "risks": [
         "Low -129.2% return on equity",
         "Elevated 3.5\u00d7 net debt / FCF",
-        "Price is 65.6% above modelled value",
-        "High 49.1\u00d7 trailing earnings multiple"
+        "Price is 66.0% above modelled value",
+        "High 49.6\u00d7 trailing earnings multiple"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=ABBV",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "CAT",
       "name": "Caterpillar, Inc.",
       "sector": "Industrials",
       "recommendation": "Review / Avoid",
-      "overall_score": 48.0,
-      "margin_of_safety": -0.717893,
+      "overall_score": 48.5,
+      "margin_of_safety": -0.700011,
       "scores": {
         "quality": 64.1,
         "durability": 74.6,
         "balance_sheet": 0.0,
-        "valuation": 21.4
+        "valuation": 23.9
       },
       "metrics": {
-        "price": 596.109985,
+        "price": 560.575012,
         "intrinsic_value": 168.166602,
         "roe": 0.416737,
         "fcf_margin": 0.110269,
@@ -1068,9 +1069,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 4.474708,
         "debt_to_equity": 2.032555,
-        "owner_earnings_yield": 0.027323,
-        "trailing_pe": 23.006947,
-        "margin_of_safety": -0.717893,
+        "owner_earnings_yield": 0.029055,
+        "trailing_pe": 22.00059,
+        "margin_of_safety": -0.700011,
         "data_flags": []
       },
       "positives": [
@@ -1078,30 +1079,30 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "risks": [
         "Elevated 4.5\u00d7 net debt / FCF",
-        "Price is 71.8% above modelled value"
+        "Price is 70.0% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=CAT",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.5,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "UNH",
       "name": "UnitedHealth Group Incorporated",
       "sector": "Healthcare",
       "recommendation": "Review / Avoid",
-      "overall_score": 46.6,
-      "margin_of_safety": -0.231931,
+      "overall_score": 46.8,
+      "margin_of_safety": -0.220952,
       "scores": {
         "quality": 42.8,
         "durability": 65.1,
         "balance_sheet": 44.2,
-        "valuation": 38.3
+        "valuation": 39.5
       },
       "metrics": {
-        "price": 362.970001,
+        "price": 357.855011,
         "intrinsic_value": 278.786119,
         "roe": 0.128105,
         "fcf_margin": 0.035916,
@@ -1111,42 +1112,43 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 3.127092,
         "debt_to_equity": 0.832951,
-        "owner_earnings_yield": 0.049427,
-        "trailing_pe": 20.506779,
-        "margin_of_safety": -0.231931,
+        "owner_earnings_yield": 0.050133,
+        "trailing_pe": 20.425514,
+        "margin_of_safety": -0.220952,
         "data_flags": []
       },
       "positives": [
         "Cash conversion is 1.3\u00d7 net income",
-        "Revenue compounded at 11.3%"
+        "Revenue compounded at 11.3%",
+        "Owner-earnings proxy yields 5.0%"
       ],
       "risks": [
         "Thin 3.6% free-cash-flow margin",
         "Elevated 3.1\u00d7 net debt / FCF",
-        "Price is 23.2% above modelled value"
+        "Price is 22.1% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=UNH",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.2,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "COP",
       "name": "ConocoPhillips",
       "sector": "Energy",
       "recommendation": "Review / Avoid",
-      "overall_score": 45.9,
-      "margin_of_safety": -0.599915,
+      "overall_score": 46.0,
+      "margin_of_safety": -0.596511,
       "scores": {
         "quality": 45.2,
         "durability": 33.3,
         "balance_sheet": 68.3,
-        "valuation": 43.4
+        "valuation": 43.7
       },
       "metrics": {
-        "price": 137.509995,
+        "price": 136.350006,
         "intrinsic_value": 55.015664,
         "roe": 0.12387,
         "fcf_margin": 0.122879,
@@ -1156,9 +1158,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 2.272953,
         "debt_to_equity": 0.363546,
-        "owner_earnings_yield": 0.04455,
-        "trailing_pe": 14.489989,
-        "margin_of_safety": -0.599915,
+        "owner_earnings_yield": 0.044929,
+        "trailing_pe": 14.367757,
+        "margin_of_safety": -0.596511,
         "data_flags": []
       },
       "positives": [
@@ -1167,14 +1169,14 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "risks": [
         "Revenue contracted at -9.1%",
-        "Price is 60.0% above modelled value"
+        "Price is 59.7% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=COP",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.1,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "CVX",
@@ -1182,15 +1184,15 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Energy",
       "recommendation": "Review / Avoid",
       "overall_score": 45.3,
-      "margin_of_safety": -0.6325,
+      "margin_of_safety": -0.632136,
       "scores": {
         "quality": 43.7,
         "durability": 33.3,
         "balance_sheet": 74.0,
-        "valuation": 39.4
+        "valuation": 39.5
       },
       "metrics": {
-        "price": 212.330002,
+        "price": 212.119995,
         "intrinsic_value": 78.031378,
         "roe": 0.065964,
         "fcf_margin": 0.089963,
@@ -1200,9 +1202,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 2.076965,
         "debt_to_equity": 0.2186,
-        "owner_earnings_yield": 0.040047,
-        "trailing_pe": 15.475947,
-        "margin_of_safety": -0.6325,
+        "owner_earnings_yield": 0.040087,
+        "trailing_pe": 15.460641,
+        "margin_of_safety": -0.632136,
         "data_flags": []
       },
       "positives": [
@@ -1215,10 +1217,10 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=CVX",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "LOW",
@@ -1226,15 +1228,15 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Consumer Cyclical",
       "recommendation": "Review / Avoid",
       "overall_score": 43.9,
-      "margin_of_safety": -0.682526,
+      "margin_of_safety": -0.679944,
       "scores": {
         "quality": 41.1,
         "durability": 46.7,
         "balance_sheet": 50.0,
-        "valuation": 42.7
+        "valuation": 43.0
       },
       "metrics": {
-        "price": 238.080002,
+        "price": 236.160004,
         "intrinsic_value": 75.584317,
         "roe": -0.670969,
         "fcf_margin": 0.08867,
@@ -1244,43 +1246,43 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 5.711018,
         "debt_to_equity": -4.505092,
-        "owner_earnings_yield": 0.057279,
-        "trailing_pe": 19.84,
-        "margin_of_safety": -0.682526,
+        "owner_earnings_yield": 0.057745,
+        "trailing_pe": 19.81208,
+        "margin_of_safety": -0.679944,
         "data_flags": []
       },
       "positives": [
         "Cash conversion is 1.1\u00d7 net income",
-        "Owner-earnings proxy yields 5.7%"
+        "Owner-earnings proxy yields 5.8%"
       ],
       "risks": [
         "Low -67.1% return on equity",
         "Revenue contracted at -3.8%",
         "Elevated 5.7\u00d7 net debt / FCF",
-        "Price is 68.3% above modelled value"
+        "Price is 68.0% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=LOW",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "HD",
       "name": "Home Depot, Inc. (The)",
       "sector": "Consumer Cyclical",
       "recommendation": "Review / Avoid",
-      "overall_score": 42.3,
-      "margin_of_safety": -0.712596,
+      "overall_score": 42.4,
+      "margin_of_safety": -0.711123,
       "scores": {
         "quality": 59.7,
         "durability": 53.6,
         "balance_sheet": 0.0,
-        "valuation": 23.7
+        "valuation": 24.0
       },
       "metrics": {
-        "price": 354.869995,
+        "price": 353.059998,
         "intrinsic_value": 101.991026,
         "roe": 1.104815,
         "fcf_margin": 0.07679,
@@ -1290,9 +1292,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 5.057805,
         "debt_to_equity": 5.100289,
-        "owner_earnings_yield": 0.035712,
-        "trailing_pe": 24.643751,
-        "margin_of_safety": -0.712596,
+        "owner_earnings_yield": 0.035895,
+        "trailing_pe": 24.518057,
+        "margin_of_safety": -0.711123,
         "data_flags": []
       },
       "positives": [
@@ -1300,14 +1302,14 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "risks": [
         "Elevated 5.1\u00d7 net debt / FCF",
-        "Price is 71.3% above modelled value"
+        "Price is 71.1% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=HD",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.1,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "XOM",
@@ -1315,15 +1317,15 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Energy",
       "recommendation": "Review / Avoid",
       "overall_score": 38.8,
-      "margin_of_safety": -0.646245,
+      "margin_of_safety": -0.64812,
       "scores": {
         "quality": 28.2,
         "durability": 33.3,
         "balance_sheet": 82.6,
-        "valuation": 35.5
+        "valuation": 35.2
       },
       "metrics": {
-        "price": 161.369995,
+        "price": 162.229996,
         "intrinsic_value": 57.085488,
         "roe": 0.111201,
         "fcf_margin": 0.072898,
@@ -1333,9 +1335,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 1.391496,
         "debt_to_equity": 0.167846,
-        "owner_earnings_yield": 0.03587,
-        "trailing_pe": 16.60185,
-        "margin_of_safety": -0.646245,
+        "owner_earnings_yield": 0.035676,
+        "trailing_pe": 16.692387,
+        "margin_of_safety": -0.64812,
         "data_flags": []
       },
       "positives": [
@@ -1343,75 +1345,30 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "risks": [
         "Revenue contracted at -6.7%",
-        "Price is 64.6% above modelled value"
+        "Price is 64.8% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=XOM",
-      "score_change": null,
-      "previous_recommendation": null
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde plc",
-      "sector": "Basic Materials",
-      "recommendation": "Review / Avoid",
-      "overall_score": 38.1,
-      "margin_of_safety": -0.83028,
-      "scores": {
-        "quality": 53.9,
-        "durability": 41.5,
-        "balance_sheet": 36.1,
-        "valuation": 0.9
-      },
-      "metrics": {
-        "price": 528.140015,
-        "intrinsic_value": 89.635821,
-        "roe": 0.180363,
-        "fcf_margin": 0.149738,
-        "fcf_conversion": 0.73775,
-        "revenue_cagr": 0.006175,
-        "fcf_cagr": -0.036574,
-        "positive_fcf_ratio": 1.0,
-        "net_debt_to_fcf": 4.522107,
-        "debt_to_equity": 0.733926,
-        "owner_earnings_yield": 0.020989,
-        "trailing_pe": 34.746056,
-        "margin_of_safety": -0.83028,
-        "data_flags": []
-      },
-      "positives": [
-        "Strong 18.0% return on equity",
-        "Healthy 15.0% free-cash-flow margin"
-      ],
-      "risks": [
-        "Elevated 4.5\u00d7 net debt / FCF",
-        "Low 2.1% owner-earnings yield",
-        "Price is 83.0% above modelled value"
-      ],
-      "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
-      "data_completeness": 100,
-      "data_date": "2026-12-03",
-      "source_url": "https://www.sec.gov/edgar/search/#/q=LIN",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "UPS",
       "name": "United Parcel Service, Inc.",
       "sector": "Industrials",
       "recommendation": "Review / Avoid",
-      "overall_score": 38.1,
-      "margin_of_safety": -0.654693,
+      "overall_score": 38.3,
+      "margin_of_safety": -0.647865,
       "scores": {
         "quality": 53.1,
         "durability": 33.3,
         "balance_sheet": 6.8,
-        "valuation": 32.8
+        "valuation": 33.6
       },
       "metrics": {
-        "price": 119.129997,
+        "price": 116.82,
         "intrinsic_value": 41.136411,
         "roe": 0.343378,
         "fcf_margin": 0.053744,
@@ -1421,9 +1378,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 4.764533,
         "debt_to_equity": 1.761878,
-        "owner_earnings_yield": 0.046976,
-        "trailing_pe": 22.691427,
-        "margin_of_safety": -0.654693,
+        "owner_earnings_yield": 0.047905,
+        "trailing_pe": 22.50867,
+        "margin_of_safety": -0.647865,
         "data_flags": []
       },
       "positives": [
@@ -1432,14 +1389,59 @@ window.BUFFETT_DASHBOARD_DATA = {
       "risks": [
         "Revenue contracted at -4.0%",
         "Elevated 4.8\u00d7 net debt / FCF",
-        "Price is 65.5% above modelled value"
+        "Price is 64.8% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=UPS",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.2,
+      "previous_recommendation": "Review / Avoid"
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc",
+      "sector": "Basic Materials",
+      "recommendation": "Review / Avoid",
+      "overall_score": 38.2,
+      "margin_of_safety": -0.828264,
+      "scores": {
+        "quality": 53.9,
+        "durability": 41.5,
+        "balance_sheet": 36.1,
+        "valuation": 1.2
+      },
+      "metrics": {
+        "price": 521.940002,
+        "intrinsic_value": 89.635821,
+        "roe": 0.180363,
+        "fcf_margin": 0.149738,
+        "fcf_conversion": 0.73775,
+        "revenue_cagr": 0.006175,
+        "fcf_cagr": -0.036574,
+        "positive_fcf_ratio": 1.0,
+        "net_debt_to_fcf": 4.522107,
+        "debt_to_equity": 0.733926,
+        "owner_earnings_yield": 0.021238,
+        "trailing_pe": 34.65737,
+        "margin_of_safety": -0.828264,
+        "data_flags": []
+      },
+      "positives": [
+        "Strong 18.0% return on equity",
+        "Healthy 15.0% free-cash-flow margin"
+      ],
+      "risks": [
+        "Elevated 4.5\u00d7 net debt / FCF",
+        "Low 2.1% owner-earnings yield",
+        "Price is 82.8% above modelled value"
+      ],
+      "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
+      "data_completeness": 100,
+      "data_date": "2026-12-07",
+      "source_url": "https://www.sec.gov/edgar/search/#/q=LIN",
+      "score_change": 0.1,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "TXN",
@@ -1447,7 +1449,7 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Technology",
       "recommendation": "Review / Avoid",
       "overall_score": 37.9,
-      "margin_of_safety": -0.925244,
+      "margin_of_safety": -0.919465,
       "scores": {
         "quality": 56.6,
         "durability": 33.3,
@@ -1455,7 +1457,7 @@ window.BUFFETT_DASHBOARD_DATA = {
         "valuation": 0.0
       },
       "metrics": {
-        "price": 294.630005,
+        "price": 273.48999,
         "intrinsic_value": 22.025409,
         "roe": 0.307319,
         "fcf_margin": 0.147212,
@@ -1465,9 +1467,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 3.521706,
         "debt_to_equity": 0.86327,
-        "owner_earnings_yield": 0.009669,
-        "trailing_pe": 36.96738,
-        "margin_of_safety": -0.925244,
+        "owner_earnings_yield": 0.010416,
+        "trailing_pe": 35.472115,
+        "margin_of_safety": -0.919465,
         "data_flags": []
       },
       "positives": [
@@ -1482,10 +1484,10 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=TXN",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "WMT",
@@ -1493,7 +1495,7 @@ window.BUFFETT_DASHBOARD_DATA = {
       "sector": "Consumer Defensive",
       "recommendation": "Review / Avoid",
       "overall_score": 36.1,
-      "margin_of_safety": -0.826784,
+      "margin_of_safety": -0.826467,
       "scores": {
         "quality": 36.0,
         "durability": 68.9,
@@ -1501,7 +1503,7 @@ window.BUFFETT_DASHBOARD_DATA = {
         "valuation": 0.0
       },
       "metrics": {
-        "price": 126.040001,
+        "price": 125.809998,
         "intrinsic_value": 21.832169,
         "roe": 0.219772,
         "fcf_margin": 0.020925,
@@ -1511,9 +1513,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 3.777257,
         "debt_to_equity": 0.67353,
-        "owner_earnings_yield": 0.014952,
-        "trailing_pe": 47.742424,
-        "margin_of_safety": -0.826784,
+        "owner_earnings_yield": 0.01498,
+        "trailing_pe": 47.6553,
+        "margin_of_safety": -0.826467,
         "data_flags": []
       },
       "positives": [
@@ -1523,30 +1525,30 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Thin 2.1% free-cash-flow margin",
         "Elevated 3.8\u00d7 net debt / FCF",
         "Low 1.5% owner-earnings yield",
-        "Price is 82.7% above modelled value"
+        "Price is 82.6% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=WMT",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
       "sector": "Consumer Cyclical",
       "recommendation": "Review / Avoid",
-      "overall_score": 35.7,
-      "margin_of_safety": -0.959374,
+      "overall_score": 35.8,
+      "margin_of_safety": -0.958721,
       "scores": {
         "quality": 21.4,
         "durability": 74.0,
         "balance_sheet": 47.9,
-        "valuation": 20.4
+        "valuation": 20.9
       },
       "metrics": {
-        "price": 258.779999,
+        "price": 254.690002,
         "intrinsic_value": 10.513322,
         "roe": 0.188948,
         "fcf_margin": 0.010733,
@@ -1556,9 +1558,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 0.75,
         "net_debt_to_fcf": 3.893177,
         "debt_to_equity": 0.372172,
-        "owner_earnings_yield": 0.00275,
-        "trailing_pe": 20.919968,
-        "margin_of_safety": -0.959374,
+        "owner_earnings_yield": 0.002794,
+        "trailing_pe": 20.589329,
+        "margin_of_safety": -0.958721,
         "data_flags": []
       },
       "positives": [
@@ -1573,26 +1575,26 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=AMZN",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.1,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "KO",
       "name": "Coca-Cola Company (The)",
       "sector": "Consumer Defensive",
       "recommendation": "Review / Avoid",
-      "overall_score": 35.5,
-      "margin_of_safety": -0.886203,
+      "overall_score": 35.4,
+      "margin_of_safety": -0.888068,
       "scores": {
         "quality": 48.0,
         "durability": 46.9,
         "balance_sheet": 16.8,
-        "valuation": 10.2
+        "valuation": 9.5
       },
       "metrics": {
-        "price": 94.849998,
+        "price": 96.43,
         "intrinsic_value": 10.793614,
         "roe": 0.407442,
         "fcf_margin": 0.110469,
@@ -1602,9 +1604,9 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 5.605363,
         "debt_to_equity": 1.414156,
-        "owner_earnings_yield": 0.012979,
-        "trailing_pe": 27.97935,
-        "margin_of_safety": -0.886203,
+        "owner_earnings_yield": 0.012767,
+        "trailing_pe": 28.445427,
+        "margin_of_safety": -0.888068,
         "data_flags": []
       },
       "positives": [
@@ -1614,30 +1616,30 @@ window.BUFFETT_DASHBOARD_DATA = {
         "Weak 0.4\u00d7 cash conversion",
         "Elevated 5.6\u00d7 net debt / FCF",
         "Low 1.3% owner-earnings yield",
-        "Price is 88.6% above modelled value"
+        "Price is 88.8% above modelled value"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=KO",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.1,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "sector": "Technology",
       "recommendation": "Review / Avoid",
-      "overall_score": 31.8,
+      "overall_score": 32.8,
       "margin_of_safety": null,
       "scores": {
         "quality": 33.3,
         "durability": 44.5,
         "balance_sheet": 0.0,
-        "valuation": 39.5
+        "valuation": 44.4
       },
       "metrics": {
-        "price": 107.690002,
+        "price": 93.190002,
         "intrinsic_value": null,
         "roe": 0.401971,
         "fcf_margin": -0.351649,
@@ -1647,8 +1649,8 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 0.5,
         "net_debt_to_fcf": null,
         "debt_to_equity": 3.674344,
-        "owner_earnings_yield": -0.070547,
-        "trailing_pe": 16.800312,
+        "owner_earnings_yield": -0.081524,
+        "trailing_pe": 14.606584,
         "margin_of_safety": null,
         "data_flags": []
       },
@@ -1659,14 +1661,14 @@ window.BUFFETT_DASHBOARD_DATA = {
       "risks": [
         "Thin -35.2% free-cash-flow margin",
         "Weak -1.4\u00d7 cash conversion",
-        "Low -7.1% owner-earnings yield"
+        "Low -8.2% owner-earnings yield"
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=ORCL",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 1.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "NEE",
@@ -1679,10 +1681,10 @@ window.BUFFETT_DASHBOARD_DATA = {
         "quality": 24.9,
         "durability": 65.6,
         "balance_sheet": 7.1,
-        "valuation": 27.9
+        "valuation": 28.0
       },
       "metrics": {
-        "price": 87.440002,
+        "price": 86.880096,
         "intrinsic_value": 0.0,
         "roe": 0.125165,
         "fcf_margin": 0.117138,
@@ -1692,8 +1694,8 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 0.75,
         "net_debt_to_fcf": 28.902834,
         "debt_to_equity": 1.751007,
-        "owner_earnings_yield": 0.017509,
-        "trailing_pe": 15.754955,
+        "owner_earnings_yield": 0.017622,
+        "trailing_pe": 15.654071,
         "margin_of_safety": -1.0,
         "data_flags": []
       },
@@ -1708,10 +1710,10 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=NEE",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "DE",
@@ -1727,7 +1729,7 @@ window.BUFFETT_DASHBOARD_DATA = {
         "valuation": 0.0
       },
       "metrics": {
-        "price": 665.789978,
+        "price": 663.409973,
         "intrinsic_value": 0.0,
         "roe": 0.193719,
         "fcf_margin": 0.072339,
@@ -1737,8 +1739,8 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 1.0,
         "net_debt_to_fcf": 16.887341,
         "debt_to_equity": 2.475915,
-        "owner_earnings_yield": 0.017999,
-        "trailing_pe": 36.342247,
+        "owner_earnings_yield": 0.018063,
+        "trailing_pe": 36.95877,
         "margin_of_safety": -1.0,
         "data_flags": []
       },
@@ -1753,26 +1755,26 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=DE",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": 0.0,
+      "previous_recommendation": "Review / Avoid"
     },
     {
       "ticker": "DUK",
       "name": "Duke Energy Corporation (Holdin",
       "sector": "Utilities",
       "recommendation": "Review / Avoid",
-      "overall_score": 14.6,
+      "overall_score": 14.5,
       "margin_of_safety": null,
       "scores": {
         "quality": 3.1,
         "durability": 20.9,
         "balance_sheet": 14.1,
-        "valuation": 34.4
+        "valuation": 34.1
       },
       "metrics": {
-        "price": 131.350006,
+        "price": 131.649994,
         "intrinsic_value": null,
         "roe": 0.09583,
         "fcf_margin": -0.052548,
@@ -1782,8 +1784,8 @@ window.BUFFETT_DASHBOARD_DATA = {
         "positive_fcf_ratio": 0.25,
         "net_debt_to_fcf": null,
         "debt_to_equity": 1.752807,
-        "owner_earnings_yield": -0.016541,
-        "trailing_pe": 19.203217,
+        "owner_earnings_yield": -0.016503,
+        "trailing_pe": 19.303518,
         "margin_of_safety": null,
         "data_flags": []
       },
@@ -1795,10 +1797,10 @@ window.BUFFETT_DASHBOARD_DATA = {
       ],
       "summary": "Current economics, leverage, valuation or data quality do not meet the screen's hurdle.",
       "data_completeness": 100,
-      "data_date": "2026-12-03",
+      "data_date": "2026-12-07",
       "source_url": "https://www.sec.gov/edgar/search/#/q=DUK",
-      "score_change": null,
-      "previous_recommendation": null
+      "score_change": -0.1,
+      "previous_recommendation": "Review / Avoid"
     }
   ]
 };
